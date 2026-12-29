@@ -2,10 +2,10 @@
 
 Simple library for PE43xx Digital Step Attenuator family of chips. Should work with all PE43xx family but I don't have those for testing. Currently only tested with PE4302.
 
-https://www.psemi.com/pdf/datasheets/pe4302ds.pdf
+https://datasheets.pro/pdf/pe4302
 https://www.psemi.com/pdf/datasheets/pe4312ds.pdf
 
-https://www.psemi.com/pdf/datasheets/pe4306ds.pdf
+https://datasheets.pro/pdf/pe4306
 
 # Usage
 
